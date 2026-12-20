@@ -1,0 +1,48 @@
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== IDE / 개인 환경 설정 =====
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# Claude Code 개인 설정 (공유용 .claude/settings.json은 커밋 대상)
+.claude/settings.local.json
+CLAUDE.local.md
+
+# ===== 환경 변수 / 민감 정보 =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+
+# ===== Backend: Gradle / Java =====
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+out/
+bin/
+*.class
+*.log
+logs/
+
+# ===== Frontend: Node / Vite =====
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vite/
+coverage/
+
+# ===== Docker =====
+docker-compose.override.yml
