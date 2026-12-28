@@ -23,3 +23,4 @@
 | [0003](0003-product-lock-and-dependency-direction.md) | 상품 수정 잠금 방식과 상품·경매 간 의존 방향 | 승인됨 |
 | [0004](0004-consistency-principle-and-order-creation.md) | 모듈 간 정합성 원칙과 낙찰 주문 생성 방식 | 승인됨 |
 | [0005](0005-auth-in-member-and-role-based-admin.md) | Auth는 member 모듈에 포함, Admin은 역할 기반으로 관리 | 승인됨 |
+| [0006](0006-module-internal-structure.md) | 모듈 내부 구조 및 업무 규칙 배치 | 승인됨 |
