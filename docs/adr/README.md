@@ -25,3 +25,4 @@
 | [0005](0005-auth-in-member-and-role-based-admin.md) | Auth는 member 모듈에 포함, Admin은 역할 기반으로 관리 | 승인됨 |
 | [0006](0006-module-internal-structure.md) | 모듈 내부 구조 및 업무 규칙 배치 | 승인됨 |
 | [0007](0007-code-placement-and-module-boundaries.md) | 코드 배치와 모듈 경계 검증 방식 | 승인됨 |
+| [0008](0008-data-reference-between-entities-and-modules.md) | 엔티티와 모듈 간 데이터 참조 방식 | 승인됨 |
